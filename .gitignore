@@ -1,0 +1,17 @@
+.rocprofv3/
+athena/
+athena-*.log
+build/
+docs/
+*.o
+*.so
+examples/
+*.txt
+paper/
+stress/
+results/
+cross_gpu/
+experiments/
+__pycache__/
+**/__pycache__/external/babelstream/build-cuda/
+plots/

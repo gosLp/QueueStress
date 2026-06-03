@@ -1,0 +1,3 @@
+[submodule "external/babelstream"]
+	path = external/babelstream
+	url = https://github.com/uob-hpc/babelstream
